@@ -10,15 +10,15 @@
 
 <br/><br/>
 
-<a href="Yhttp://portfolio-opal-xi-46.vercel.app/">
-  <img src="https://img.shields.io/badge/🚀%20Live%20Portfolio-00C853?style=for-the-badge&logo=vercel&logoColor=white" />
+<a href="http://portfolio-opal-xi-46.vercel.app/">
+  <img src="https://img.shields.io/badge/%20Live%20Portfolio-00C853?style=for-the-badge&logo=vercel&logoColor=white" />
 </a>
 &nbsp;
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/Jagrati-G">
   <img src="https://img.shields.io/badge/💻%20GitHub-111111?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 &nbsp;
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/jagrati-gautam-452114292/">
   <img src="https://img.shields.io/badge/LinkedIn-00A86B?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
